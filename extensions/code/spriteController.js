@@ -296,7 +296,7 @@
             hideFromPalette: isPM,
             arguments: {
               speak: {
-                type: Scratch.ArgumentType.NUMBER,
+                type: Scratch.ArgumentType.STRING,
                 defaultValue: "Hello!",
               },
               spritemenu: {
@@ -312,7 +312,7 @@
             hideFromPalette: isPM,
             arguments: {
               think: {
-                type: Scratch.ArgumentType.NUMBER,
+                type: Scratch.ArgumentType.STRING,
                 defaultValue: "Hmm...",
               },
               spritemenu: {
@@ -424,7 +424,7 @@
 
     getrandomsprite() {
       const sprites = this.allsprites();
-      return sprites[Math.floor(Math.random() * sprites.length)];
+      return sprites[Math.floor(Math.random() * sprites.length)].value;
     }
 
     getcurrentsprite(args, util) {
